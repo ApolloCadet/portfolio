@@ -57,6 +57,7 @@
 }
 
 .embla__controls {
+  padding: 0 1rem;
   display: grid;
   grid-template-columns: auto 1fr;
   justify-content: space-between;
@@ -119,6 +120,7 @@
 }
 
 .embla__dots {
+  padding-right: 0.4rem;
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;

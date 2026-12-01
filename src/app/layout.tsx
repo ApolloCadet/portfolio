@@ -72,6 +72,7 @@ export default function RootLayout({
                     label="Projects"
                     items={[
                       { href: "/projects/BLIMP", label: "BLIMP" },
+                      { href: "/projects/paradox-creatures", label: "Paradox Creatures" },
                       { href: "/projects/inputStack", label: "Input Stack" },
                       { href: "/projects/sporeganizer", label: "Sporeganizer" },
                     ]}

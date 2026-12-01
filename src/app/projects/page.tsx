@@ -1,4 +1,4 @@
-import { BlimpIcon, BracesContent, InputStackLogo, PixelArtIconsBox, PixelArtIconSunglasses } from "@/icons";
+import { BlimpIcon, BracesContent, InputStackLogo, ParadoxCreaturesLogo, PixelArtIconsBox, PixelArtIconSunglasses } from "@/icons";
 import ProjectCard from "@/components/ProjectCard";
 
 export default function Projects() {
@@ -39,6 +39,37 @@ export default function Projects() {
             <li><BracesContent />Frontend: React, Next.js</li>
             <li><BracesContent />Backend: Cloudflare Workers</li>
             <li><BracesContent />Database: Cloudflare D1 (SQLite)</li>
+          </ul>
+        </ProjectCard>
+
+
+        <ProjectCard
+          href="projects/paradox-creatures"
+          label="Paradox Creatures"
+          carousel={[{ src: "/showcase/ParadoxCreaturesHomepage12-1-2026.png", alt: "Screenshot of the Paradox Creatures homepage" }, { src: "/headshots/powersheadshot.webp", alt: "Mathew Powers in his office holding Paradox Creatures book #5." }]}
+          status={<><hr /><span style={{ fontSize: "inherit" }}>Wordpress Site Design, Development, and Custom Plugin Creation</span></>}
+          url="https://paradoxcreatures.studio/"
+          icon={<ParadoxCreaturesLogo style={{ width: "100%", padding: "5px 0px" }} alignmentBaseline="central" />}>
+          <h1
+            style={{ display: "block", textAlign: "center", fontWeight: "500", fontSize: "20px" }}>
+            Harnessing the Paradoxian Omniverse into a navigatable webpage.
+          </h1>
+          <p>
+            Worked in a team for our client, Mathew Powers, who wanted a custom website to showcase his Paradoxian Omniverse project and his many, many creatures.
+          </p>
+
+          <p><strong>Impact: </strong>Worked alongside a client to give them a custom website that effectively showcased their Paradoxian Omniverse project and the many creatures within it.</p>
+
+          <span><strong>Key Features</strong></span>
+          <ul style={{ marginBottom: "14px" }} className="customLiIcon">
+            <li><PixelArtIconsBox />Custom Wordpress Plugin for Creature Search & Filter Page</li>
+            <li><PixelArtIconsBox />Custom post type </li>
+            <li><PixelArtIconsBox />Creature community building!</li>
+          </ul>
+
+          <span><strong>Tech Stack</strong></span>
+          <ul className="customLiIcon">
+            <li><BracesContent />Wordpress & PHP</li>
           </ul>
         </ProjectCard>
 
