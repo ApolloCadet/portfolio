@@ -26,7 +26,7 @@ export default function Contact() {
         </div>
         <form
           target="_blank"
-          action="https://formsubmit.co/3ce6dbeb9134a143121be25cc9e08bf1"
+          action="https://formsubmit.co/el/yinete"
           method="POST">
           <input type="hidden" name="_url" value="https://erinballinger.com" />
           <label htmlFor="name">Full Name</label>
