@@ -7,10 +7,6 @@ export default function Contact() {
     <>
       <h1>Contact</h1>
       <div className="contact">
-        <h4>
-          Interested in freelance web design or development services?
-          Reach out — I’d love to hear about your project.
-        </h4>
         <div className="socials">
           <a href="https://www.linkedin.com/in/erin-ballinger/" target="_blank">
             <LinkedinIconPixelated
@@ -24,6 +20,9 @@ export default function Contact() {
             <p style={{ fontFamily: "ft88" }}>Github</p>
           </a>
         </div>
+        <h4>
+          If you would like to reach out to me, please fill out the form below and I will get back to you as soon as possible!
+        </h4>
         <form
           target="_blank"
           action="https://formsubmit.co/erin@erinballinger.com"
