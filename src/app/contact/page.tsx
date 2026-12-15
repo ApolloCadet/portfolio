@@ -26,7 +26,7 @@ export default function Contact() {
         </div>
         <form
           target="_blank"
-          action="https://formsubmit.co/el/yinete"
+          action="https://formsubmit.co/erin@erinballinger.com"
           method="POST">
           <input type="hidden" name="_url" value="https://erinballinger.com" />
           <label htmlFor="name">Full Name</label>
@@ -57,6 +57,9 @@ export default function Contact() {
           </button>
         </form>
       </div>
+      <p style={{ opacity: 0.8, textAlign: "center", marginTop: "1em" }}>
+        or you can email me directly at erin@erinballinger.com
+      </p>
     </>
   );
 }
