@@ -31,7 +31,7 @@ export default function ParadoxCreaturesProjectPage() {
       </div>
 
       <hr />
-      <EmblaCarousel options={{ loop: true }} slides={[{ src: "/showcase/ParadoxCreaturesHomepage12-1-2026.png", alt: "Screenshot of the Paradox Creatures homepage" }, { src: "/headshots/powersheadshot.webp", alt: "Mathew Powers in his office holding Paradox Creatures book #5." }]} />
+      <EmblaCarousel options={{ loop: true }} slides={[{ src: "/showcase/ParadoxCreaturesHomepage12-1-2026.png", alt: "Screenshot of the Paradox Creatures homepage" }, { src: "/paradoxcreatures/powersheadshot.webp", alt: "Mathew Powers in his office holding Paradox Creatures book #5." }]} />
 
       <hr />
       <h2>Key Features</h2>

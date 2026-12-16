@@ -46,7 +46,7 @@ export default function Projects() {
         <ProjectCard
           href="projects/paradox-creatures"
           label="Paradox Creatures"
-          carousel={[{ src: "/showcase/ParadoxCreaturesHomepage12-1-2026.png", alt: "Screenshot of the Paradox Creatures homepage" }, { src: "/headshots/powersheadshot.webp", alt: "Mathew Powers in his office holding Paradox Creatures book #5." }]}
+          carousel={[{ src: "/showcase/ParadoxCreaturesHomepage12-1-2026.png", alt: "Screenshot of the Paradox Creatures homepage" }, { src: "/paradoxcreatures/powersheadshot.webp", alt: "Mathew Powers in his office holding Paradox Creatures book #5." }]}
           status={<><hr /><span style={{ fontSize: "inherit" }}>Wordpress Site Design, Development, and Custom Plugin Creation</span></>}
           url="https://paradoxcreatures.studio/"
           icon={<ParadoxCreaturesLogo style={{ width: "100%", padding: "5px 0px" }} alignmentBaseline="central" />}>

@@ -71,15 +71,24 @@ export default function RootLayout({
                     href="/projects"
                     label="Projects"
                     items={[
-                      { href: "/projects/BLIMP", label: "BLIMP" },
-                      { href: "/projects/paradox-creatures", label: "Paradox Creatures" },
-                      { href: "/projects/inputStack", label: "Input Stack" },
-                      { href: "/projects/sporeganizer", label: "Sporeganizer" },
+                      { href: "/projects/BLIMP", label: "├ BLIMP" },
+                      {
+                        href: "/projects/paradox-creatures",
+                        label: (
+                          <>
+                            ├ Paradox
+                            <br />
+                            │ Creatures
+                          </>
+                        ),
+                      },
+                      { href: "/projects/inputStack", label: "├ Input Stack" },
+                      { href: "/projects/sporeganizer", label: "└ Sporeganizer" },
                     ]}
                   />
                   {/* <NavItem label="Freelance" href="/freelance" /> */}
                   <NavItem label="About" href="/about" />
-                  <NavItem label="Contact" href="/contact" />
+                  <NavItem label="Contact" href="/contact" last />
                   {/* <NavItem label="Support Me" href="/support" /> */}
                   {/* <NavItem label="404" href="/404" /> */}
                 </nav>
